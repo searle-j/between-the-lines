@@ -21,7 +21,7 @@ description: "SSR improves agent harnesses with different-sized sets of lessons 
 
 - Giving a harness optimizer more tasks to learn from can only get you so far.
 - Misleading lessons, near-duplicate solutions, and conflicting advice can all add noise.
-- In each round, pull lessons from every task, then try improving the harness with different subsets of those lessons.
+- In each round, pull lessons from every task, let the agent pick the ones that matter most right now, and use those to improve the harness.
 
 ---
 
