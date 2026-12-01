@@ -65,28 +65,18 @@ description: "ScholarEvolve searches for research papers, implements their techn
 - Combining modules worked better than the best single-module patch. But taking the highest-scoring modules from their individual evaluations didn't always produce the best combination.
 - When papers were introduced in three batches by publication date, performance improved with each batch. Meta-Harness plateaued over the same number of iterations.
 - Some techniques hurt performance. Three of the twenty patches substantially reduced it.
-
-### Additional Details
-
-- Examples of the generated code, using Qwen on AppWorld.
-  - **Tools.** Add a macro for looking up API documentation, and check and repair code syntax before execution.
-  - **Context.** Score chunks of history by relevance to the task and recency, then allocate space accordingly.
-  - **Skills.** Extract recurring API call sequences from successful runs and organize them into pseudocode procedures.
-  - **Workflow.** Planning, solving, and critique roles each propose actions, and a verification role chooses among them.
-- Much of the gain came from consistency. About 73% of the tasks that improved with Qwen had already succeeded in one or two of three attempts. Some tasks also got worse, with 221 improving and 57 regressing.
-- Some failures responded much better to the changes than others. Response-format failures fell by more than half, from 492 to 206. Constraint violations and failures to retrieve enough information barely changed.
-- The same paper could lead to different outcomes across models. A candidate based on CoEvo-Mem substantially hurt Qwen's performance, while GPT-5.4-mini adopted it as the final memory module. What gets evaluated is the implementation for a particular model and harness.
-- The selection rules are simple. Sort topic clusters by size, then pick one paper from each in turn. Rank module combinations by the sum of their individual improvements and test only a shortlist.
-- Skills and memory are built solely from successful runs on the optimization tasks, and their contents stay fixed during evaluation.
-- Improving the harness before something breaks remains a design goal. The three-batch experiment reconstructed the arrival of research by publication date. Whether this prevents failures in live applications still needs to be tested.
+  - The same technique could perform differently across models. CoEvo-Mem, a memory management method, substantially hurt Qwen's performance but was adopted as GPT-5.4-mini's final module.
+  - Some problems also proved hard to fix through harness changes. For example, failures to retrieve enough information barely improved.
 
 ---
 
 ## Reflections
 
-- With AI capabilities climbing and AI-written papers arriving every day, do I really need to read and implement all this research myself? That question led me to this paper.
-- My takeaway is to hand as much of that work to AI as possible.
-- If reading and trying every paper seems inefficient, or we simply can't afford the compute, it could help to filter research against our goals before implementing it. That probably means looking into AI scientist research beyond harness optimization.
+- AI's role in research and development
+  - With AI capabilities climbing and AI-written papers arriving every day, do I really need to read and implement all this research myself? That question led me to this paper.
+  - My takeaway is to hand as much of that work to AI as possible.
+  - If reading and trying every paper seems inefficient, or we simply can't afford the compute, it could help to filter research against our goals before implementing it. That probably means looking into AI scientist research beyond harness optimization.
+- The practical takeaway is to quickly filter out problems that harness improvements can't solve. There's plenty of research on pruning, but is there a better way to tell whether changing the harness can help? More reading needed...
 
 ---
 
