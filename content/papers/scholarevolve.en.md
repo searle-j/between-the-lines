@@ -75,7 +75,7 @@ description: "ScholarEvolve searches for research papers, implements their techn
 - AI's role in research and development
   - With AI capabilities climbing and AI-written papers arriving every day, do I really need to read and implement all this research myself? That question led me to this paper.
   - My takeaway is to hand as much of that work to AI as possible.
-  - If reading and trying every paper seems inefficient, or we simply can't afford the compute, it could help to filter research against our goals before implementing it. That probably means looking into AI scientist research beyond harness optimization.
+  - If reading every paper and trying them out one by one seems inefficient, or we simply can't afford the compute, it could help to filter research against our goals before implementing it. That probably means looking into AI scientist research beyond harness optimization.
 - The practical takeaway is to quickly filter out problems that harness improvements can't solve. There's plenty of research on pruning, but is there a better way to tell whether changing the harness can help? More reading needed...
 
 ---
