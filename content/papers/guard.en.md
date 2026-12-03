@@ -21,7 +21,7 @@ description: "GUARD has two candidate revisions compete on the same tasks each r
 
 - When an agent keeps revising its harness from its own experience alone, it often ends up worse than where it started.
 - With nothing to compare the current revision against, it's hard to tell why the score went up or down.
-- Take a cue from contrastive learning: produce two revisions each round, score them, and carry the lessons from the difference between the winner and the loser into the next round.
+- Take a cue from contrastive learning *(Author's note. The concept of contrastive learning doesn't appear in the paper. To me, though, the heart of the method is telling apart similar things that work from those that don't, so I went ahead and brought it up...!)*: produce two revisions each round, score them, and carry the lessons from the difference between the winner and the loser into the next round.
 
 ---
 
