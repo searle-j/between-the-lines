@@ -34,7 +34,7 @@ description: "Agent Management Science proposes treating how we organize and man
 
 ### Motivation
 - Plenty of studies show that how agents are configured and managed matters in an agent system. Adding or changing an agent can make the whole system better, break it, or even push it into dangerous behavior.
-- Yet agent management is still done by feel rather than by science. With 40% of US companies looking to scale up their agent systems, that's a real cause for concern!
+- Yet agent management is still done by feel rather than by science. With 40% of large US companies looking to scale up their agent systems, that's a real cause for concern!
 - Hence the need for AMS. Scientifically analyzing and managing the collective behavior of agents from a management perspective is no longer optional. It's a must.
 
 ### Lessons from human management
@@ -50,14 +50,14 @@ description: "Agent Management Science proposes treating how we organize and man
   - Have solutions evaluated by a department with no stake in them.
   - Go back to an earlier stage when a solution is rejected.
   - And so on...
-- And these methods are already being actively used in agent systems.
+- And the authors applied these methods to an agent system and sharply raised its accuracy on math problems.
 
 ### Managing humans and agents alike
 - So how much does management science actually help? Let's find out through three small experiments!
 
 #### Experiment 1. Agent teams are prone to groupthink.
 - Eight Qwen3.5-9B agents worked on hard math problems (MathArena), and the only thing varied was how often they could see each other's work.
-- The more often they consulted one another, the more often they ended up with the same solution, right or wrong. Such cases shot up from 11% to 33%.
+- The more often they consulted one another, the more often they ended up with the same solution, right or wrong (for wrong answers, from 11% to 33%).
 
 #### Experiment 2. There is no one-size-fits-all org structure.
 - Ten coding agents were grouped either as a single team or as two teams of five, and the two setups were compared on program reconstruction tasks (ProgramLab).
@@ -65,7 +65,7 @@ description: "Agent Management Science proposes treating how we organize and man
 
 #### Experiment 3. Learning from experience is inherently hard.
 - When agents revise their own harness, can they achieve real improvement from noisy evaluation scores?
-- The authors applied harness optimization methods such as GEPA and Meta-Harness to a benchmark called tau2-bench. Of the 150 candidates that came out ahead of their parents, only a few showed a statistically significant difference. In other words, optimizers often mistake a lucky score for an improvement and head off in the wrong direction.
+- The authors applied harness optimization methods such as GEPA and Meta-Harness to a benchmark called tau2-bench. Of the 150 candidates that came out ahead of their parents, only 22% showed a difference of at least one standard error. In other words, optimizers often mistake a lucky score for an improvement and head off in the wrong direction.
 - For reference, management science calls it superstitious learning when an organization draws the wrong lessons from its experience. The remedy is to experiment systematically or to ask what would have happened had things been done differently.
 
 ### Autoresearch won't solve agent management
