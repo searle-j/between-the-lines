@@ -26,7 +26,7 @@ description: "Agent Management Science proposes treating how we organize and man
 
 - How AI agents are deployed and managed largely determines how well the whole agent system performs, yet effective agent management remains more a matter of gut feeling than science.
 - The authors propose Agent Management Science (AMS), the study of how to deploy and manage one or more agents to achieve a goal.
-- Their experiments support the claim that successful theories from the tradition of human management research (e.g., groupthink, contingency theory, superstitious learning) hold up when applied to agent systems too.
+- With three simple experiments, they support the claim that established theories from the tradition of human management research (e.g., groupthink, contingency theory, superstitious learning) hold up in agent systems too.
 
 ---
 
@@ -73,7 +73,7 @@ description: "Agent Management Science proposes treating how we organize and man
 - The authors think that's unlikely to work. Autoresearch finds one decent solution. It doesn't propose any principle of management.
   - Experiments cost too much for agents to build good management principles from the ground up every time. It's more efficient to use the principles management science has already discovered through countless studies.
   - In short, the point is to avoid a cold start.
-- So it makes sense to sketch out a few structures for the agent system using management science and the knowledge of domain experts, and to use autoresearch to validate them!
+- Instead, it makes sense to draw on management science and domain expertise to sketch out the structure of the agent system, and to use autoresearch to validate it!
 
 ---
 
@@ -82,8 +82,7 @@ description: "Agent Management Science proposes treating how we organize and man
 - Bringing a management perspective into agent systems seems like an idea worth trying. But...
   - Does it really have to be a symbolic approach, so to speak, where we build common-sense structures on top of management principles? Wouldn't a computational view that allows for unexplainable structures have more room to grow?
   - If a cold start is really that unappealing, couldn't we just hand the vast management science literature to an agent that designs the organization?
-- As for the bigger picture, can the banner of targeting agent systems with no humans in them at all really scale? Research areas like Human AI Task Allocation have been emerging lately. Rather than "transplanting" management science into agent systems, wouldn't it be better to "incorporate" agents into existing management science as a new kind of actor?
-  - Of course, I know nothing about management science... but imagination is free...!
+- As for the bigger picture, can the banner of studying agent systems with no humans in them at all really scale? Research areas like Human AI Task Allocation have been emerging lately. Rather than "transplanting" management science into agent systems, wouldn't it be better to "incorporate" agents into existing management science as a new kind of actor? Of course, I know nothing about management science... but imagination is free...!
 - Also, if this is management science, I'd expect cost-benefit analysis to show up as an important variable. I can't help wondering whether the authors approached it with too much of an engineer's mindset.
 
 ---
