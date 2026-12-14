@@ -79,4 +79,4 @@ description: "ActiveSaddler groups tasks by how they failed and picks the next t
 
 ---
 
-#AI #LLM #agent #harness #optimization #curriculum_learning
+#AI #LLM #agent #harness #optimization #curriculum_learning #self_improvement

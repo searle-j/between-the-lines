@@ -86,4 +86,4 @@ description: "A self-improvement method that uses discussion to turn agents' exp
 
 ---
 
-#AI #LLM #agent #memory #harness
+#AI #LLM #agent #memory #harness #self_improvement

@@ -79,4 +79,4 @@ description: "매 턴 수정안 두 개를 같은 과제로 겨루게 하고 이
 
 ---
 
-#AI #LLM #agent #harness #optimization #continual_learning #evolutionary_search #contrastive_learning
+#AI #LLM #agent #harness #optimization #continual_learning #evolutionary_search #contrastive_learning #self_improvement

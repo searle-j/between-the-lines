@@ -79,4 +79,4 @@ description: "GUARD has two candidate revisions compete on the same tasks each r
 
 ---
 
-#AI #LLM #agent #harness #optimization #continual_learning #evolutionary_search #contrastive_learning
+#AI #LLM #agent #harness #optimization #continual_learning #evolutionary_search #contrastive_learning #self_improvement

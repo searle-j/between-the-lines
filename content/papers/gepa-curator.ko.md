@@ -82,4 +82,4 @@ description: "과제별 실행 이력을 보고 이번에 풀 과제와 참고�
 
 ---
 
-#AI #LLM #agent #harness #optimization #evolutionary_search #curriculum_learning
+#AI #LLM #agent #harness #optimization #evolutionary_search #curriculum_learning #self_improvement

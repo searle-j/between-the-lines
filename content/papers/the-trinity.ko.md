@@ -116,4 +116,4 @@ description: 과제를 필요한 능력에 따라 트리로 묶어 노드마다 
 
 ---
 
-#AI #LLM #agent #harness #optimization #multimodal #curriculum_learning #sim2real
+#AI #LLM #agent #harness #optimization #multimodal #curriculum_learning #sim2real #self_improvement

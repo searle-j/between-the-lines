@@ -113,4 +113,4 @@ description: "The Trinity organizes tasks into a tree by the capabilities they r
 
 ---
 
-#AI #LLM #agent #harness #optimization #multimodal #curriculum_learning #sim2real
+#AI #LLM #agent #harness #optimization #multimodal #curriculum_learning #sim2real #self_improvement

@@ -82,4 +82,4 @@ description: "GEPA-Curator uses task histories to choose tasks and past successf
 
 ---
 
-#AI #LLM #agent #harness #optimization #evolutionary_search #curriculum_learning
+#AI #LLM #agent #harness #optimization #evolutionary_search #curriculum_learning #self_improvement

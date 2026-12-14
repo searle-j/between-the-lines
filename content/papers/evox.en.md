@@ -85,4 +85,4 @@ description: "EvoX uses LLMs to improve search strategies as well as the solutio
 
 ---
 
-#AI #LLM #optimization #evolutionary_search #harness
+#AI #LLM #optimization #evolutionary_search #harness #self_improvement

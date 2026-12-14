@@ -73,4 +73,4 @@ description: "SSR improves agent harnesses with different-sized sets of lessons 
 
 ---
 
-#AI #LLM #agent #harness #optimization #evolutionary_search #data_scaling
+#AI #LLM #agent #harness #optimization #evolutionary_search #data_scaling #self_improvement

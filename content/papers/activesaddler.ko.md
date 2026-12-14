@@ -84,4 +84,4 @@ description: 실패한 과제들을 원인별로 묶고, 하네스가 바뀔 때
 
 ---
 
-#AI #LLM #agent #harness #optimization #curriculum_learning
+#AI #LLM #agent #harness #optimization #curriculum_learning #self_improvement

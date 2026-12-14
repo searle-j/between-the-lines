@@ -169,4 +169,4 @@ AVO는 진화적 탐색을 (i.e., 샘플링, 생성, 평가) 고정된 파이프
 
 ---
 
-#AI #LLM #agent #GPU #software #optimization #evolutionary_search #attention #hardware #machine_learning_system
+#AI #LLM #agent #GPU #software #optimization #evolutionary_search #attention #hardware #machine_learning_system #self_improvement

@@ -93,4 +93,4 @@ description: "실패 로그만 보고 고치는 대신, 에이전트가 논문�
 
 ---
 
-#AI #LLM #agent #harness #optimization #evolutionary_search #AI_scientist
+#AI #LLM #agent #harness #optimization #evolutionary_search #AI_scientist #self_improvement

@@ -92,4 +92,4 @@ description: "ScholarEvolve searches for research papers, implements their techn
 
 ---
 
-#AI #LLM #agent #harness #optimization #evolutionary_search #AI_scientist
+#AI #LLM #agent #harness #optimization #evolutionary_search #AI_scientist #self_improvement
