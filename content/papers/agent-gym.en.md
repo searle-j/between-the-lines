@@ -20,7 +20,7 @@ description: "AgentGym is a framework that puts 14 environments and 89 tasks beh
 
 ## TL;DR
 
-- There was no environment for training and evaluating LLM agents across many tasks of different kinds.
+- There was no unified environment for training and evaluating LLM agents across many tasks of different kinds.
 - AgentGym runs each of its 14 environments as its own server and ties them together behind a single interface, so you get one unified environment.
 - On top of that, the paper proposes AgentSTaR, a training method that takes the trajectories where the agent succeeded at a task on AgentGym and trains the agent on them again.
 
@@ -34,7 +34,7 @@ description: "AgentGym is a framework that puts 14 environments and 89 tasks beh
 - This paper introduces AgentGym. AgentGym offers 7 domains, 14 environments, and 89 tasks.
   - The 7 domains are web navigation, text games, household tasks, digital games, embodied tasks, tool use, and programming.
   - Note that the experiments in this paper use only 11 of the 14 environments.
-- The goal is to see whether performance improves when the agent explores the AgentGym environments on its own and the results are fed back into the model to update its parameters.
+- The goal is to see whether performance improves when the agent explores the AgentGym environments on its own and the resulting trajectories are fed back into the model to update its parameters.
 
 ### What AgentGym proposes
 - AgentGym basically gives agents interactive environments in the ReAct format, that is, in the form 'thought - action - observation - thought - action - ...'.
@@ -51,7 +51,7 @@ description: "AgentGym is a framework that puts 14 environments and 89 tasks beh
 - Each environment stays up as its own server, and what they share is the interface for sending requests to each server.
 
 ### Running AgentGym
-- Now it's time to run AgentGym.
+- Now it's time to see how effective AgentGym is.
 
 #### Building the data
 - First, build the data. Training an agent takes two kinds of data.
